@@ -2,9 +2,8 @@
 
 Implements Equations (1)-(14) of:
     Wu, T., Y. Ding, Q. Zhu, Q. Huang, and H. Wu.
-    "Direction-Constrained Surface-to-Field Coupling and Entity-Anchored
-    Spatiotemporal Representation for Mobile Machinery-Geology Interaction:
-    A TBM Case Study."
+    "Dynamic 3D Object-Field Modeling of Machinery-Geology Interactions
+    for Underground Digital Twins: A TBM Case Study."
 
 Coordinate & azimuth conventions (consistent with Section 3.4, Figure 10, Table 5):
     - Local machine frame: +x = advance axis (face at x = 0, shield behind at x <= 0),

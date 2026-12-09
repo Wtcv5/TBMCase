@@ -1,8 +1,8 @@
-# Surface-to-Field Coupling & Entity-Anchored Spatiotemporal Representation (TBM Case Study)
+# Dynamic 3D Object–Field Modeling of Machinery–Geology Interactions (TBM Case Study)
 
 Official code and deidentified case-study data repository accompanying the manuscript:
 
-> **Direction-Constrained Surface-to-Field Coupling and Entity-Anchored Spatiotemporal Representation for Mobile Machinery–Geology Interaction: A TBM Case Study**  
+> **Dynamic 3D Object–Field Modeling of Machinery–Geology Interactions for Underground Digital Twins: A TBM Case Study**  
 > Tingchen Wu, Yulin Ding\*, Qing Zhu, Qiyu Huang, Haoyu Wu  
 > Faculty of Geosciences and Environmental Engineering, Southwest Jiaotong University, Chengdu, China
 
