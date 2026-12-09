@@ -1,0 +1,25 @@
+case_id,timestamp,step_id,chainage_m,advance_rate_mm_min,total_thrust_kN,cutterhead_rpm,cutterhead_torque_kNm,penetration_mm_rev,shield_pressure_MPa,shield_displacement_mm,status,operation_note,raw_record_count,gripper_pressure_raw
+B,2020-02-01 00:00:00,B_N001,-5.5,0.0,0.0,0.0,0.0,0.0,5.849333333333334,,context,Case-relative 0.5 m median; calendar date and absolute chainage removed.,2466,243.88
+B,2020-02-01 00:47:49,B_N002,-5.0,36.95,23307.28,4.37,3598.38,8.47,7.27,,context,Case-relative 0.5 m median; calendar date and absolute chainage removed.,405,250.69
+B,2020-02-01 01:30:16,B_N003,-4.5,0.0,0.0,0.0,0.0,0.0,7.664666666666666,,context,Case-relative 0.5 m median; calendar date and absolute chainage removed.,2080,241.2
+B,2020-02-01 02:29:53,B_N004,-4.0,0.0,0.0,4.06,257.97,0.0,8.49,,context,Case-relative 0.5 m median; calendar date and absolute chainage removed.,1425,250.41
+B,2020-02-01 03:26:27,B_N005,-3.5,0.0,0.0,0.0,0.0,0.0,8.461666666666666,,context,Case-relative 0.5 m median; calendar date and absolute chainage removed.,1949,233.04
+B,2020-02-01 04:07:20,B_N006,-3.0,37.75,21440.07,4.12,4151.795,9.2,5.200666666666668,,context,Case-relative 0.5 m median; calendar date and absolute chainage removed.,380,234.64
+B,2020-02-01 04:48:06,B_N007,-2.5,0.0,0.0,0.0,0.0,0.0,7.908166666666666,,context,Case-relative 0.5 m median; calendar date and absolute chainage removed.,2020,233.07
+B,2020-02-01 05:58:40,B_N008,-2.0,0.0,0.0,0.0,0.0,0.0,8.559666666666667,,context,Case-relative 0.5 m median; calendar date and absolute chainage removed.,2178,232.81
+B,2020-02-01 06:42:07,B_N009,-1.5,36.42,20879.91,4.19,3226.63,8.7,6.677,,context,Case-relative 0.5 m median; calendar date and absolute chainage removed.,427,233.98
+B,2020-02-01 07:14:00,B_N010,-1.0,0.0,0.0,0.0,0.0,0.0,9.003166666666669,,context,Case-relative 0.5 m median; calendar date and absolute chainage removed.,1476,233.74
+B,2020-02-01 07:45:53,B_N011,-0.5,39.34,25284.23,4.45,3794.13,8.85,8.217,,severe_resistance_candidate,Case-relative 0.5 m median; calendar date and absolute chainage removed.,391,249.41
+B,2020-02-01 09:01:56,B_N012,0.0,0.0,0.0,0.0,0.0,0.0,8.366000000000001,,severe_resistance_candidate,Case-relative 0.5 m median; calendar date and absolute chainage removed.,4156,242.8
+B,2020-02-01 10:19:07,B_N013,0.5,36.42,23766.24,4.45,2970.42,8.18,8.067333333333334,,severe_resistance_candidate,Case-relative 0.5 m median; calendar date and absolute chainage removed.,463,250.14
+B,2020-02-01 10:57:35,B_N014,1.0,0.0,0.0,0.0,0.0,0.0,10.378000000000002,,context,Case-relative 0.5 m median; calendar date and absolute chainage removed.,1835,246.5
+B,2020-02-01 11:54:14,B_N015,1.5,0.0,0.0,0.0,0.0,0.0,11.187666666666669,,context,Case-relative 0.5 m median; calendar date and absolute chainage removed.,1488,241.315
+B,2020-02-01 12:26:06,B_N016,2.0,38.55,27607.550000000003,5.03,2878.3,7.66,8.042166666666665,,context,Case-relative 0.5 m median; calendar date and absolute chainage removed.,374,253.675
+B,2020-02-01 13:09:56,B_N017,2.5,0.0,0.0,0.0,0.0,0.0,11.206,,context,Case-relative 0.5 m median; calendar date and absolute chainage removed.,2234,266.415
+B,2020-02-01 13:54:58,B_N018,3.0,37.75,25476.66,5.06,3147.78,7.44,7.788999999999999,,context,Case-relative 0.5 m median; calendar date and absolute chainage removed.,398,271.19500000000005
+B,2020-02-01 14:32:24,B_N019,3.5,0.0,0.0,0.0,0.0,0.0,9.113499999999998,,context,Case-relative 0.5 m median; calendar date and absolute chainage removed.,1850,262.395
+B,2020-02-01 15:10:57,B_N020,4.0,35.89,23096.32,5.03,3142.77,7.17,6.877,,context,Case-relative 0.5 m median; calendar date and absolute chainage removed.,453,266.57
+B,2020-02-01 15:54:18,B_N021,4.5,0.0,0.0,0.0,0.0,0.0,8.758,,context,Case-relative 0.5 m median; calendar date and absolute chainage removed.,2128,265.21
+B,2020-02-01 16:36:24,B_N022,5.0,34.56,21627.505,3.44,3984.32,10.1,6.8533333333333335,,context,Case-relative 0.5 m median; calendar date and absolute chainage removed.,396,262.195
+B,2020-02-01 17:15:32,B_N023,5.5,0.0,0.0,0.0,0.0,0.0,7.231333333333334,,context,Case-relative 0.5 m median; calendar date and absolute chainage removed.,1922,243.85
+B,2020-02-01 17:51:02,B_N024,6.0,36.69,19652.69,3.45,3804.71,10.614999999999998,5.5065,,context,Case-relative 0.5 m median; calendar date and absolute chainage removed.,186,239.59

@@ -1,0 +1,2 @@
+case_id,case_type,chainage_label,chainage_start_m,chainage_end_m,event_chainage_m,event_time,window_start_time,window_end_time,engineering_description,intervention,label_basis,data_status
+B,B_severe_resistance_candidate,CASE_B_REFERENCE,-6.0,6.0,0.0,2020-02-01 09:06:28,2020-02-01 07:46:03,2020-02-01 10:26:47,Data-driven severe-resistance candidate with reduced advance and elevated loads.,unknown,data-driven feature signature; not site-log confirmed,DEIDENTIFIED_CANDIDATE_REAL_DATA

@@ -1,0 +1,27 @@
+{
+  "status": "DEIDENTIFIED_CASE_RELATIVE_INPUTS",
+  "monitor_context_width_m": 12.0,
+  "spatial_bin_m": 0.5,
+  "geology_margins_m": {
+    "rear": 17.0,
+    "forward": 5.0
+  },
+  "registration_uncertainty_m": 0.5,
+  "geology_corridor_half_width_m": 10.0,
+  "removed": [
+    "absolute project chainage",
+    "shield-head chainage",
+    "original survey coordinates",
+    "original calendar dates",
+    "source file paths",
+    "original ring identifiers"
+  ],
+  "preserved": [
+    "case-relative geometry",
+    "state order",
+    "within-case time intervals",
+    "monitoring values",
+    "Vp/Vs values",
+    "surface template"
+  ]
+}

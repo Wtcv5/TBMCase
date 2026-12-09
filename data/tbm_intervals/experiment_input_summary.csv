@@ -1,0 +1,5 @@
+case_id,candidate_name,core_lo,core_hi,core_center,monitor_lo,monitor_hi,geology_lo,geology_hi,monitoring_states,geology_support_points,missing_displacement
+A,A_jamming_candidate,-1.0,1.0,0.0,-11.11999999999898,0.8800000000010186,-28.11999999999898,5.880000000001019,25,2200,True
+B,B_severe_resistance_candidate,-0.5,0.5,0.0,-6.0,6.0,-23.0,11.0,24,2200,True
+C,C_low_velocity_non_jamming_candidate,-1.5,1.5,0.0,-6.0,6.0,-23.0,11.0,25,2200,True
+D,D_ordinary_reference_candidate,-1.0,1.0,0.0,-6.0,6.0,-23.0,11.0,24,2200,True

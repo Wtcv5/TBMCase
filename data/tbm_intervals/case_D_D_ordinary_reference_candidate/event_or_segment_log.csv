@@ -1,0 +1,2 @@
+case_id,case_type,chainage_label,chainage_start_m,chainage_end_m,event_chainage_m,event_time,window_start_time,window_end_time,engineering_description,intervention,label_basis,data_status
+D,D_ordinary_reference_candidate,CASE_D_REFERENCE,-6.0,6.0,0.0,2020-04-01 10:02:38,2020-04-01 08:08:06,2020-04-01 11:57:00,Data-driven higher-velocity ordinary reference candidate with stable excavation.,unknown,data-driven feature signature; not site-log confirmed,DEIDENTIFIED_CANDIDATE_REAL_DATA

@@ -1,0 +1,2 @@
+case_id,case_type,chainage_label,chainage_start_m,chainage_end_m,event_chainage_m,event_time,window_start_time,window_end_time,engineering_description,intervention,label_basis,data_status
+A,A_jamming_candidate,CASE_A_REFERENCE,-11.11999999999898,0.8800000000010186,0.0,2020-01-02 04:51:44,2020-01-01 23:39:10,2020-01-02 09:50:06,Data-driven near-stall candidate with cutter rotation and elevated resistance.,unknown,data-driven feature signature; not site-log confirmed,DEIDENTIFIED_CANDIDATE_REAL_DATA
